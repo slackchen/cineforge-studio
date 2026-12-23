@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 1,
+  "projectId": "h3_duanjian-h3-ep01",
+  "seasonNumber": 1,
+  "episodeNumber": 2,
+  "title": "第2集·剑中灵",
+  "hookSummary": "飞升门后并非仙界，云绝坠入星魂剑冢，与少女剑灵云璃从斗嘴到并肩，通过万剑试炼并合力重铸断剑。",
+  "cliffhanger": "陆离与太虚感知星魂未灭，下令封山；陆离请命亲自进入剑冢追杀云绝、夺取云璃。",
+  "scriptSummary": "第二集节奏由坠落惊险、欢喜斗嘴、万剑试炼、剑心回忆和重铸高潮组成。云璃承担向导、吐槽、情感揭示和战斗辅助功能；镜头时长从约3秒快切到7至8秒情绪/动作长镜交替，避免第一集近似固定4秒一镜的平均感。",
+  "locations": [
+    {
+      "id": "star_rift",
+      "name": "星陨坠道",
+      "timeOfDay": "无昼夜·星河裂隙",
+      "atmosphere": "蓝紫时空甬道、倒悬星河、漂浮古剑碎片与失重岩石，惊险中带梦幻感。",
+      "visualPromptEn": "竖屏9:16仙侠时空裂隙，蓝紫色星云隧道向远方收缩，倒悬星河、漂浮岩石和古老剑片，空间方向错乱，冷色体积光、粒子、空气透视和真实金属质感；无人物、无文字、无水印。",
+      "locked": false
+    },
+    {
+      "id": "sword_tomb",
+      "name": "星魂剑冢",
+      "timeOfDay": "永恒幽蓝魂火",
+      "atmosphere": "地下环形青铜剑台与万千倒悬残剑，剑鸣如潮，威严、危险且具有史诗感。",
+      "visualPromptEn": "竖屏9:16巨大地下剑冢，黑色深渊上方倒悬成千上万残破古剑，青蓝剑魂火光点，中央环形青铜剑台刻满古老符文，远处有星河般剑气瀑布；冷青与暗金配色，体积雾、真实金属锈蚀、宏大空间纵深；无人物、无文字、无水印。",
+      "locked": false
+    },
+    {
+      "id": "sword_memory",
+      "name": "剑心忆境",
+      "timeOfDay": "暖金回忆光",
+      "atmosphere": "断剑内部的静水记忆空间，旧剑碎片如星辰漂浮，温柔、伤感、适合揭示三百年前往事。",
+      "visualPromptEn": "竖屏9:16写意仙侠记忆空间，平静黑色水面倒映暖金色古代山门与雷云，发光旧剑碎片和灯火悬浮在空中，薄雾与金色光粒形成柔软体积光，画面克制温暖；无清晰可辨人物正脸、无文字、无水印。",
+      "locked": false
+    }
+  ],
+  "yunli": {
+    "id": "char_mxq4jm9m_a975",
+    "name": "云璃",
+    "role": "supporting",
+    "gender": "female",
+    "ageGroup": "teen",
+    "bio": "十六岁外表的断剑剑灵，寄宿在云绝的残剑中。嘴硬心软、反应极快，紧张时爱用玩笑和损人掩饰担心；熟悉星魂剑冢与三百年前往事，是云绝的同伴、向导和剑心见证者。她不是只会卖萌的挂件，关键时刻会用剑灵之力帮云绝稳定剑气、重铸断剑。",
+    "visualAnchors": {
+      "ageAndBuild": "Chinese woman, 16, female, slim, medium height, healthy complexions",
+      "faceAndHair": "sharp cheekbones, high forehead, long black hair tied in a braid, slightly rounded eyes with a soft glow",
+      "outfit": "浅蓝绣金无袖高领仙裙，深蓝丝绦束腰，衣料轻盈；灵体状态时裙摆和发梢边缘带极淡金蓝剑光，胸前小玉佩持续发出柔和金蓝微光。",
+      "signatureItem": "金蓝微光玉佩、与断剑裂纹同频的剑魂光粒；可短暂化作剑纹光带，但不变成巨大武器。",
+      "compiledPromptEn": "超写实电影级仙侠少女角色，16岁中国少女剑灵，小巧清瘦、中等身高，健康肤色，尖巧下巴与高额头，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙和深蓝丝绦，胸前佩戴发出金蓝微光的小玉佩，裙摆与发梢可有极淡剑灵光边；真实皮肤、发丝、刺绣布料和玉石质感，竖屏9:16，柔和轮廓光，85mm人像，浅景深，胶片颗粒；避免卡通化、低幼化、夸张网红脸和多余饰品。"
+    },
+    "voice": {
+      "speakerId": "cn_teen_girl",
+      "rate": 1.04,
+      "defaultEmotion": "happy",
+      "previewText": "别拔了，再拔，你那半截剑也只剩半截柄。",
+      "timbrePrompt": "清脆灵动的十六岁少女声线，语速略快，尾音常带一点狡黠上扬；吐槽时不尖刻，真正担心时音量放轻、气息更真，避免成熟御姐音、机械合成音和夸张夹子音。"
+    },
+    "seed": 164833,
+    "locked": true,
+    "bibleAssets": [
+      {
+        "id": "char_mxq4jm9m_a975-portrait",
+        "kind": "portrait",
+        "label": "云璃 · 定妆肖像",
+        "path": "h3-media/bible-local/characters/char_mxq4jm9m_a975-portrait.png",
+        "seed": 783525105,
+        "width": 896,
+        "height": 1152,
+        "updatedAt": "2026-12-16T12:48:07.248Z"
+      }
+    ],
+    "referenceImagePath": "h3-media/bible-local/characters/char_mxq4jm9m_a975-portrait.png"
+  },
+  "scenes": [
+    {
+      "id": "scene_ep02_1_golden_gate",
+      "index": 1,
+      "title": "天门倒卷",
+      "locationId": "golden_gate"
+    },
+    {
+      "id": "scene_ep02_2_star_rift",
+      "index": 2,
+      "title": "星陨坠道",
+      "locationId": "star_rift"
+    },
+    {
+      "id": "scene_ep02_3_sword_tomb",
+      "index": 3,
+      "title": "星魂剑冢·万剑试炼",
+      "locationId": "sword_tomb"
+    },
+    {
+      "id": "scene_ep02_4_sword_memory",
+      "index": 4,
+      "title": "剑心忆境",
+      "locationId": "sword_memory"
+    },
+    {
+      "id": "scene_ep02_5_sword_tomb_core",
+      "index": 5,
+      "title": "剑冢核心·重铸与追令",
+      "locationId": "sword_tomb"
+    }
+  ],
+  "shots": [
+    {
+      "beat": "hook",
+      "shotSize": "EWS",
+      "cameraMove": "pull_out",
+      "cameraAngle": "high_angle",
+      "transitionIn": "cut",
+      "characterIds": [
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s01",
+      "index": 1,
+      "title": "天门倒卷·飞升之后是深渊",
+      "durationSec": 5.2,
+      "locationId": "golden_gate",
+      "visualDescriptionZh": "飞升金门没有放出接引仙光，反而形成巨大漩涡，云绝和断剑被门内幽蓝裂隙吸走。",
+      "visualPromptEn": "竖屏9:16电影级仙侠镜头。问仙崖上空的金色飞升门突然像水面一样倒卷，门后不是仙界琼楼，而是深不见底的蓝紫色空间裂隙；强大吸力卷起碎石、云雾和云绝的灰白染血衣袍。云绝紧握断剑被拖向门内，回头望向人间，神情震惊却不肯松手。金色门光与幽蓝裂隙形成强烈冷暖对比，体积光、飞散粒子、真实布料和发丝运动，镜头缓慢后拉并轻微震动。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。 人物口型为画外旁白，不出现说话动作。",
+      "dialogueLines": [
+        {
+          "id": "e2-s01-line-1",
+          "speakerId": "narrator",
+          "speakerName": "旁白",
+          "text": "飞升之门开启，可门后等待他的，并不是仙界。",
+          "emotion": "calm",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "narrator",
+        "speakerName": "旁白",
+        "text": "飞升之门开启，可门后等待他的，并不是仙界。",
+        "emotion": "calm"
+      },
+      "sceneId": "scene_ep02_1_golden_gate"
+    },
+    {
+      "beat": "escalation",
+      "shotSize": "WS",
+      "cameraMove": "handheld",
+      "cameraAngle": "high_angle",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s02",
+      "index": 2,
+      "title": "星陨坠道·抱剑坠落",
+      "durationSec": 4.6,
+      "locationId": "star_rift",
+      "visualDescriptionZh": "云绝在漂浮着古剑碎片的星陨甬道中坠落，狼狈护住断剑。",
+      "visualPromptEn": "竖屏9:16。云绝坠入一条由蓝紫星光、破碎剑片和失重岩石组成的漫长甬道，上下方向错乱，远处有星河倒悬。他在风中翻滚，用双臂护住断剑，衣袍和碎发被气流猛烈掀起，撞击到一块浮石后继续下坠。镜头手持跟随，带速度模糊和掠过镜头的剑光碎片，惊险但不血腥。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s02-line-1",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "这不是飞升……是坠崖！",
+          "emotion": "shocked",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "yunjue",
+        "speakerName": "云绝",
+        "text": "这不是飞升……是坠崖！",
+        "emotion": "shocked"
+      },
+      "sceneId": "scene_ep02_2_star_rift"
+    },
+    {
+      "beat": "twist",
+      "shotSize": "ECU",
+      "cameraMove": "push_in",
+      "cameraAngle": "low_angle",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s03",
+      "index": 3,
+      "title": "断剑开口·剑灵云璃",
+      "durationSec": 3.6,
+      "locationId": "star_rift",
+      "bridgeWithPrevious": true,
+      "bridgeTailSec": 2,
+      "visualDescriptionZh": "断剑裂纹中亮起金蓝微光，一个少女声音带着笑意响起。",
+      "visualPromptEn": "竖屏9:16极近特写。云绝手中的残破断剑在坠落中震颤，剑刃裂纹里亮起温暖的金蓝色光粒，光粒像小鱼一样绕着他的手指游动；云绝警觉低头，眼中映出剑光。背景星陨甬道虚化成流动光斑，镜头从断剑缓慢推到云绝眼睛，神秘中带一点俏皮。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s03-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "恭喜，答对了。",
+          "emotion": "sarcastic",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "恭喜，答对了。",
+        "emotion": "sarcastic"
+      },
+      "sceneId": "scene_ep02_2_star_rift"
+    },
+    {
+      "beat": "setup",
+      "shotSize": "MS",
+      "cameraMove": "static",
+      "cameraAngle": "two_shot",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s04",
+      "index": 4,
+      "title": "云璃现身·别拔了",
+      "durationSec": 6,
+      "locationId": "star_rift",
+      "bridgeWithPrevious": true,
+      "bridgeTailSec": 2,
+      "visualDescriptionZh": "云璃从剑光中凝成少女身影，抱臂悬浮在云绝面前，云绝差点松手。",
+      "visualPromptEn": "竖屏9:16双人中景。失重的星陨甬道里，金蓝光粒在断剑上方汇聚成云璃的半透明灵体，她抱着手臂、脚尖轻点一道漂浮剑片，表情狡黠。云绝狼狈地悬在浮石旁，一手握剑一手戒备，差点被她的出现惊得松手。两人之间有自然的眼神交流和喜剧节奏，光粒随云璃说话轻轻跳动。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s04-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "别拔了，再拔，你那半截剑也只剩半截柄。",
+          "emotion": "sarcastic",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s04-line-2",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "你是谁？为何会在我的剑里？",
+          "emotion": "shocked",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "别拔了，再拔，你那半截剑也只剩半截柄。",
+        "emotion": "sarcastic"
+      },
+      "sceneId": "scene_ep02_2_star_rift"
+    },
+    {
+      "beat": "setup",
+      "shotSize": "MCU",
+      "cameraMove": "pan_right",
+      "cameraAngle": "over_shoulder",
+      "transitionIn": "cut",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s05",
+      "index": 5,
+      "title": "辈分玩笑·剑灵祖宗",
+      "durationSec": 5.2,
+      "locationId": "star_rift",
+      "visualDescriptionZh": "云璃故作老成地抬下巴，云绝皱眉，紧张坠落中出现短暂斗嘴。",
+      "visualPromptEn": "竖屏9:16过肩镜头，先从云绝肩后看云璃得意抬下巴，再轻微摇到云绝无语皱眉。云璃用手指绕着发光辫梢，身体随失重轻轻漂浮；云绝仍紧握断剑，背景星陨碎片持续掠过。表演轻松有趣，表情细腻，节奏像欢喜冤家初遇。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s05-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "我叫云璃，是这柄剑的剑灵。按辈分，你该叫一声祖宗。",
+          "emotion": "happy",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s05-line-2",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "……剑灵也会趁火打劫？",
+          "emotion": "sarcastic",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "我叫云璃，是这柄剑的剑灵。按辈分，你该叫一声祖宗。",
+        "emotion": "happy"
+      },
+      "sceneId": "scene_ep02_2_star_rift"
+    },
+    {
+      "beat": "escalation",
+      "shotSize": "EWS",
+      "cameraMove": "pull_out",
+      "cameraAngle": "high_angle",
+      "transitionIn": "flash_white",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s06",
+      "index": 6,
+      "title": "坠入星魂剑冢",
+      "durationSec": 6.6,
+      "locationId": "sword_tomb",
+      "visualDescriptionZh": "甬道尽头炸开蓝光，两人落入悬浮万千残剑的幽暗剑冢深渊。",
+      "visualPromptEn": "竖屏9:16大远景。蓝紫甬道尽头突然展开巨大的地下剑冢，无数残破古剑倒悬在黑色深渊上方，剑身发出疏密不一的青蓝魂火，远处环形青铜剑台被星河般的剑气环绕。云绝和云璃从高空光门中坠落，渺小身影穿过密集剑林。镜头大幅拉开，空间宏伟、神秘且危险，体积雾和剑光层次丰富。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s06-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "欢迎来到星魂剑冢。外面的人想你死，这里的剑，也不一定想你活。",
+          "emotion": "calm",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "欢迎来到星魂剑冢。外面的人想你死，这里的剑，也不一定想你活。",
+        "emotion": "calm"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "setup",
+      "shotSize": "MS",
+      "cameraMove": "push_in",
+      "cameraAngle": "low_angle",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s07",
+      "index": 7,
+      "title": "万剑悲鸣·偏要它们认",
+      "durationSec": 7,
+      "locationId": "sword_tomb",
+      "visualDescriptionZh": "云绝撑剑站起，四周残剑震颤；云璃收敛玩笑，观察他的选择。",
+      "visualPromptEn": "竖屏9:16低角度中景。云绝落在青铜剑台边缘，嘴角带血，用断剑撑地艰难站起；周围千百残剑轻轻震颤，剑鸣形成可见的青色声波。云璃落在他身侧，灵体光芒被剑鸣压得微微晃动，她原本的笑意慢慢收起。云绝抬眼看向剑林深处，眼神从疲惫转为倔强。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s07-line-1",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "它们为什么在叫？",
+          "emotion": "sad",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s07-line-2",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "因为你弱。万剑认主，从不认废人。",
+          "emotion": "calm",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s07-line-3",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "那我，偏要让它们认。",
+          "emotion": "determined",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "yunjue",
+        "speakerName": "云绝",
+        "text": "它们为什么在叫？",
+        "emotion": "sad"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "escalation",
+      "shotSize": "WS",
+      "cameraMove": "handheld",
+      "cameraAngle": "side_profile",
+      "transitionIn": "cut",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s08",
+      "index": 8,
+      "title": "剑试开始·左边低头",
+      "durationSec": 6.8,
+      "locationId": "sword_tomb",
+      "visualDescriptionZh": "数柄残剑突然射出，云璃一边躲闪一边指挥，云绝在剑雨中狼狈应对。",
+      "visualPromptEn": "竖屏9:16动作中远景。青铜剑台上的残剑接连挣脱悬浮阵列，拖着青蓝尾迹射向云绝；云绝以断剑格挡、侧身翻滚，火星和剑气擦过石柱。云璃飘在安全的剑碑上，双手拢在嘴边焦急指挥，辫子和灵体光带随动作摆动。动作方向清晰，剑击有重量感，镜头跟随但不混乱。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s08-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "左边！低头！你是剑修，不是木桩！",
+          "emotion": "angry",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "左边！低头！你是剑修，不是木桩！",
+        "emotion": "angry"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "escalation",
+      "shotSize": "CU",
+      "cameraMove": "whip_zoom",
+      "cameraAngle": "low_angle",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s09",
+      "index": 9,
+      "title": "狼狈翻滚·笨死了",
+      "durationSec": 3,
+      "locationId": "sword_tomb",
+      "bridgeWithPrevious": true,
+      "bridgeTailSec": 2,
+      "visualDescriptionZh": "云绝贴地滑过，一柄剑擦着发梢钉入地面，碎石溅到脸上。",
+      "visualPromptEn": "竖屏9:16近景快速镜头。云绝贴地翻滚，黑色碎发被剑气扬起，残剑擦着他的发梢钉入青铜地面，火花溅到脸侧；他咬牙喘息，眼神却越来越专注。浅景深、强烈运动模糊和金属碰撞火花，动作连贯承接上一镜。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s09-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "笨死了。",
+          "emotion": "sarcastic",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "笨死了。",
+        "emotion": "sarcastic"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "twist",
+      "shotSize": "MCU",
+      "cameraMove": "push_in",
+      "cameraAngle": "over_shoulder",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s10",
+      "index": 10,
+      "title": "不是攻击，是试我",
+      "durationSec": 5.8,
+      "locationId": "sword_tomb",
+      "bridgeWithPrevious": true,
+      "bridgeTailSec": 2,
+      "visualDescriptionZh": "云绝不再格挡，伸手靠近一柄震颤的剑，发现剑意在试探他的胆魄。",
+      "visualPromptEn": "竖屏9:16过肩近景。云绝突然停止格挡，松开断剑，赤手伸向停在喉前的残剑；剑锋映出他的眼睛，狂暴剑气在靠近掌心时变成细小光粒。云璃从后方飞来，惊讶地睁大眼睛。云绝的表情从紧绷变为顿悟，周围时间仿佛变慢。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s10-line-1",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "它们不是要杀我，是在试我。",
+          "emotion": "determined",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s10-line-2",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "哟，摔了这么多次，总算没把脑子摔坏。",
+          "emotion": "happy",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "yunjue",
+        "speakerName": "云绝",
+        "text": "它们不是要杀我，是在试我。",
+        "emotion": "determined"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "escalation",
+      "shotSize": "CU",
+      "cameraMove": "static",
+      "cameraAngle": "three_quarter",
+      "transitionIn": "cut",
+      "characterIds": [
+        "char_mxq4jm9m_a975",
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s11",
+      "index": 11,
+      "title": "强行引动万剑",
+      "durationSec": 4.2,
+      "locationId": "sword_tomb",
+      "visualDescriptionZh": "云璃察觉云绝要强行牵引剑冢灵力，第一次露出慌张。",
+      "visualPromptEn": "竖屏9:16云璃近景。她脸上的玩笑消失，金蓝瞳孔中映出正在亮起的巨大剑阵，伸手想阻止云绝；灵体边缘因剑冢灵力冲击而变得透明闪烁。背景虚化成旋转的青蓝光环，情绪从俏皮转为真实担忧。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s11-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "住手！以你现在的灵力，会被万剑震碎经脉！",
+          "emotion": "fearful",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "住手！以你现在的灵力，会被万剑震碎经脉！",
+        "emotion": "fearful"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "climax",
+      "shotSize": "WS",
+      "cameraMove": "push_in",
+      "cameraAngle": "low_angle",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s12",
+      "index": 12,
+      "title": "剑鸣灌体·碎了再铸",
+      "durationSec": 7.2,
+      "locationId": "sword_tomb",
+      "bridgeWithPrevious": true,
+      "bridgeTailSec": 2,
+      "visualDescriptionZh": "万千残剑绕云绝旋转，剑气灌入断剑，云绝承受剧痛却不肯跪下。",
+      "visualPromptEn": "竖屏9:16低角度环绕全景。星魂剑冢所有残剑形成巨大的旋转剑涡，青蓝剑气如洪流灌入云绝手中的断剑，剑身上的旧裂纹逐条亮起；云绝单膝几乎跪地，又硬生生站起，嘴角溢血，衣袍和长发被灵压向上掀起。地面青铜纹路发光，碎石悬浮，画面有强烈能量冲击但保持人物结构稳定。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s12-line-1",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "那就碎了——再重铸！",
+          "emotion": "angry",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "yunjue",
+        "speakerName": "云绝",
+        "text": "那就碎了——再重铸！",
+        "emotion": "angry"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "twist",
+      "shotSize": "CU",
+      "cameraMove": "push_in",
+      "cameraAngle": "two_shot",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "char_mxq4jm9m_a975",
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s13",
+      "index": 13,
+      "title": "三百年前的笨蛋",
+      "durationSec": 5.4,
+      "locationId": "sword_tomb",
+      "visualDescriptionZh": "剑鸣短暂安静，云璃望着云绝，像透过他看见另一个人。",
+      "visualPromptEn": "竖屏9:16双人近景。狂暴剑涡在背景中放慢、虚化，云璃轻轻落在云绝面前，伸手想碰他流血的嘴角却穿过光粒；她的眼神温柔又难过。云绝喘息着看她，不明白她为何突然沉默。青蓝剑光在两人脸上缓慢流动。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s13-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "你总是这样。三百年了，一点都没变。",
+          "emotion": "sad",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s13-line-2",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "你……认识我？",
+          "emotion": "shocked",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "你总是这样。三百年了，一点都没变。",
+        "emotion": "sad"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "setup",
+      "shotSize": "MS",
+      "cameraMove": "static",
+      "cameraAngle": "side_profile",
+      "transitionIn": "cut",
+      "characterIds": [
+        "char_mxq4jm9m_a975",
+        "yunjue"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s14",
+      "index": 14,
+      "title": "我认识的是这把剑",
+      "durationSec": 6.2,
+      "locationId": "sword_tomb",
+      "bridgeWithPrevious": true,
+      "bridgeTailSec": 2,
+      "visualDescriptionZh": "云璃转身避开云绝的目光，指向断剑上的古老剑纹，记忆空间开始浮现。",
+      "visualPromptEn": "竖屏9:16侧面中景。云璃转身飘向断剑，指尖划过剑身上的古老纹路，金蓝光芒随她的轨迹点亮；云绝撑剑站在她身后。剑冢深处的黑暗逐渐变成温暖的金色记忆光点，仿佛旧时光正在打开。云璃嘴硬地笑着，眼眶却微红。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s14-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "不认识。我只认识这把剑，还有那个死也不肯松手的笨蛋。",
+          "emotion": "tender",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "不认识。我只认识这把剑，还有那个死也不肯松手的笨蛋。",
+        "emotion": "tender"
+      },
+      "sceneId": "scene_ep02_3_sword_tomb"
+    },
+    {
+      "beat": "twist",
+      "shotSize": "WS",
+      "cameraMove": "push_in",
+      "cameraAngle": "high_angle",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s15",
+      "index": 15,
+      "title": "剑心忆境·他放弃了飞升",
+      "durationSec": 7.8,
+      "locationId": "sword_memory",
+      "visualDescriptionZh": "金色记忆空间中浮现模糊的前代剑修背影，他独自挡在山门前，断剑碎裂。",
+      "visualPromptEn": "竖屏9:16写意回忆场景。剑心忆境是一片悬浮着旧剑碎片和暖金灯火的静水空间，水面倒映着模糊的古代山门与漫天雷云；一个与云绝轮廓相似但面容模糊的白衣剑修背影挡在众人之前，断剑在雷击中崩裂。云绝和云璃站在水面旁观看，像隔着一层发光的记忆薄纱。画面悲伤、温暖、克制，不出现清晰可辨的额外角色正脸，避免增加新角色资产。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s15-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "三百年前，他也站在这里。明明可以独自飞升，却为了护一群人，把剑断了，把魂火也散了。",
+          "emotion": "sad",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "三百年前，他也站在这里。明明可以独自飞升，却为了护一群人，把剑断了，把魂火也散了。",
+        "emotion": "sad"
+      },
+      "sceneId": "scene_ep02_4_sword_memory"
+    },
+    {
+      "beat": "escalation",
+      "shotSize": "MCU",
+      "cameraMove": "push_in",
+      "cameraAngle": "two_shot",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s16",
+      "index": 16,
+      "title": "剑可断，人不能跪",
+      "durationSec": 5.8,
+      "locationId": "sword_memory",
+      "visualDescriptionZh": "云绝问出后悔与否，云璃学着旧主人的语气回答，云绝说出自己的不甘。",
+      "visualPromptEn": "竖屏9:16双人中近景。暖金水面反射在云绝和云璃脸上，云璃抬头看云绝，眼神从怀念转为坚定；云绝握紧断剑，伤痕累累的手微微发抖。两人之间的光粒像碎剑片一样漂浮，情绪由悲伤转向不屈。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s16-line-1",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "他后悔吗？",
+          "emotion": "sad",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s16-line-2",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "他说，剑可断，人不能跪。你看，你和他一样嘴硬。",
+          "emotion": "tender",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s16-line-3",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "我不是他。我只是不想再被人踩在脚下。",
+          "emotion": "determined",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "yunjue",
+        "speakerName": "云绝",
+        "text": "他后悔吗？",
+        "emotion": "sad"
+      },
+      "sceneId": "scene_ep02_4_sword_memory"
+    },
+    {
+      "beat": "climax",
+      "shotSize": "MS",
+      "cameraMove": "pull_out",
+      "cameraAngle": "low_angle",
+      "transitionIn": "cut",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s17",
+      "index": 17,
+      "title": "万剑听我不服",
+      "durationSec": 4.8,
+      "locationId": "sword_memory",
+      "visualDescriptionZh": "云璃含泪而笑，抬手把剑心忆境的力量引向云绝，四周碎片开始共鸣。",
+      "visualPromptEn": "竖屏9:16低角度中景。云璃眼中含泪却灿烂一笑，双手结印，胸前玉佩放出温暖金光；平静水面荡开环形波纹，无数记忆碎片与断剑残片从水面升起。云绝站在光的中心，断剑裂纹与他的心跳同步发亮。画面从温柔过渡到即将爆发的高能量状态。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s17-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "那就让万剑听听，你的不服。",
+          "emotion": "happy",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "那就让万剑听听，你的不服。",
+        "emotion": "happy"
+      },
+      "sceneId": "scene_ep02_4_sword_memory"
+    },
+    {
+      "beat": "climax",
+      "shotSize": "WS",
+      "cameraMove": "push_in",
+      "cameraAngle": "low_angle",
+      "transitionIn": "flash_white",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s18",
+      "index": 18,
+      "title": "共同重铸·这一次我陪你",
+      "durationSec": 7.4,
+      "locationId": "sword_tomb",
+      "visualDescriptionZh": "云璃化作金蓝剑魂光带缠绕断剑，万千碎片汇聚，云绝与她共同完成重铸。",
+      "visualPromptEn": "竖屏9:16宏大动作高潮。星魂剑冢中央，云璃的灵体化作金蓝交织的剑魂光带，与千百断剑碎片一起围绕云绝旋转；云绝双手握剑，灵力与剑鸣形成冲天光柱。碎片在高温灵光中拼合，断剑逐渐长出新的剑刃轮廓，金蓝符文沿剑脊流动。云璃在光中重新凝出身影，对云绝伸出手。镜头推进有力，粒子、金属融合和能量冲击真实，不出现多余剑或畸形手部。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s18-line-1",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "云绝，伸手！这一次，我陪你重铸。",
+          "emotion": "determined",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "char_mxq4jm9m_a975",
+        "speakerName": "云璃",
+        "text": "云绝，伸手！这一次，我陪你重铸。",
+        "emotion": "determined"
+      },
+      "sceneId": "scene_ep02_5_sword_tomb_core"
+    },
+    {
+      "beat": "climax",
+      "shotSize": "MS",
+      "cameraMove": "push_in",
+      "cameraAngle": "low_angle",
+      "transitionIn": "coherent",
+      "characterIds": [
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s19",
+      "index": 19,
+      "title": "新剑成形·不斩天门",
+      "durationSec": 6.8,
+      "locationId": "sword_tomb",
+      "bridgeWithPrevious": true,
+      "bridgeTailSec": 2,
+      "visualDescriptionZh": "光芒散去，云绝手持重铸长剑，云璃落在剑格旁，剑冢万剑低鸣臣服。",
+      "visualPromptEn": "竖屏9:16低角度环绕中景。刺眼金光缓缓收敛，云绝站在环形剑台中央，手中长剑比断剑更完整，剑刃如秋水，金蓝纹路若隐若现；云璃坐在剑格旁的光粒上，晃着脚笑。原本悬浮的万千残剑同时低垂剑尖，像在行礼。云绝抬剑指向前方，衣袍在剑风中稳定飘动，英雄感强但表演克制。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。",
+      "dialogueLines": [
+        {
+          "id": "e2-s19-line-1",
+          "speakerId": "yunjue",
+          "speakerName": "云绝",
+          "text": "这一剑，不斩天门，斩尽人间不平。",
+          "emotion": "determined",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        }
+      ],
+      "dialogue": {
+        "speakerId": "yunjue",
+        "speakerName": "云绝",
+        "text": "这一剑，不斩天门，斩尽人间不平。",
+        "emotion": "determined"
+      },
+      "sceneId": "scene_ep02_5_sword_tomb_core"
+    },
+    {
+      "beat": "cliffhanger",
+      "shotSize": "WS",
+      "cameraMove": "push_in",
+      "cameraAngle": "high_angle",
+      "transitionIn": "cut",
+      "characterIds": [
+        "luli",
+        "taixu",
+        "yunjue",
+        "char_mxq4jm9m_a975"
+      ],
+      "negativePromptEn": "多肢、多脸、五官漂移、手指畸形、武器融合、剑数量错乱、现代物品、字幕、水印、文字、logo、过度卡通化、夸张血腥",
+      "takes": [],
+      "status": "draft",
+      "id": "e2-s20",
+      "index": 20,
+      "title": "宗门追令·陆离亲至",
+      "durationSec": 8.2,
+      "locationId": "sword_tomb",
+      "visualDescriptionZh": "剑冢上空浮现宗门水镜，陆离与太虚发现星魂未灭；云璃的笑容凝固。",
+      "visualPromptEn": "竖屏9:16交叉剪辑感的悬疑收尾。星魂剑冢上方的空间像暗色水面一样裂开，浮现问剑崖宗门高台的巨大金色水镜：陆离银白绣金道袍、手持长剑，神情阴狠；太虚长老紫金道袍、手持拂尘，冷漠下令。镜外云绝持新剑抬头，云璃挡在他身前，灵体因宗门封印光而闪烁。画面在陆离冷笑和云璃担忧的眼神之间推进，结尾留黑前保持强烈悬念。超写实真人仙侠质感，云绝是20岁清瘦凌厉的黑发少年剑修，黑色长发半束、额前碎发，灰白染血粗布旧袍，腰悬残破断剑；保持脸型、发型、服装、断剑结构一致。云璃是16岁外表的灵动少女剑灵，小巧清瘦，黑色长发编成单辫，圆润眼睛带淡金剑光，穿浅蓝绣金无袖高领仙裙与深蓝丝绦，胸前小玉佩发出金蓝微光；身体边缘可有极淡的金蓝灵剑光晕，但仍是真实少女质感，不是卡通幽灵；保持脸型、发型、服装、玉佩一致。 陆离为24岁俊朗阴狠的大师兄，玉冠束发，银白绣金云纹华贵道袍；太虚为约70岁白须长老，紫金刺绣宽袖道袍，手持白色马尾拂尘。",
+      "dialogueLines": [
+        {
+          "id": "e2-s20-line-1",
+          "speakerId": "luli",
+          "speakerName": "陆离",
+          "text": "星魂气息……他竟然还没死。",
+          "emotion": "angry",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s20-line-2",
+          "speakerId": "taixu",
+          "speakerName": "太虚长老",
+          "text": "传令封山。剑冢里的东西，绝不能让他带走。",
+          "emotion": "angry",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s20-line-3",
+          "speakerId": "luli",
+          "speakerName": "陆离",
+          "text": "这一次，我亲自去。",
+          "emotion": "sarcastic",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native"
+        },
+        {
+          "id": "e2-s20-line-4",
+          "speakerId": "char_mxq4jm9m_a975",
+          "speakerName": "云璃",
+          "text": "他们追来了。",
+          "emotion": "fearful",
+          "pauseAfterSec": 0.22,
+          "voiceSource": "h3_native",
+          "carriedFromPreviousCut": false
+        }
+      ],
+      "dialogue": {
+        "speakerId": "luli",
+        "speakerName": "陆离",
+        "text": "星魂气息……他竟然还没死。",
+        "emotion": "angry"
+      },
+      "sceneId": "scene_ep02_5_sword_tomb_core"
+    }
+  ],
+  "musicPlan": {
+    "enabled": true,
+    "moodId": "daily_light",
+    "mode": "random",
+    "autoByBeat": false,
+    "musicFreeH3Bed": true,
+    "allowOverNativeMusic": false,
+    "volume": 0.78,
+    "fadeInSec": 2.5,
+    "fadeOutSec": 3,
+    "ducking": "off",
+    "cursor": 0,
+    "segments": [
+      {
+        "id": "ep02-gate-fate",
+        "moodId": "fate_mystery",
+        "mode": "fixed",
+        "fixedTrackId": "foreboding-fate",
+        "startShotId": "e2-s01",
+        "endShotId": "e2-s01",
+        "sourceInSec": 0,
+        "volume": 0.74,
+        "fadeInSec": 2,
+        "fadeOutSec": 2.5,
+        "transition": "crossfade",
+        "crossfadeSec": 2.5,
+        "enabled": true
+      },
+      {
+        "id": "ep02-spirit-banter",
+        "moodId": "daily_light",
+        "mode": "random",
+        "startShotId": "e2-s02",
+        "endShotId": "e2-s07",
+        "volume": 0.72,
+        "fadeInSec": 2.5,
+        "fadeOutSec": 3,
+        "transition": "crossfade",
+        "crossfadeSec": 3,
+        "ducking": "off",
+        "enabled": true
+      },
+      {
+        "id": "ep02-sword-trial",
+        "moodId": "battle_action",
+        "mode": "random",
+        "startShotId": "e2-s08",
+        "endShotId": "e2-s14",
+        "volume": 0.8,
+        "fadeInSec": 2,
+        "fadeOutSec": 3,
+        "transition": "crossfade",
+        "crossfadeSec": 2.5,
+        "ducking": "off",
+        "enabled": true
+      },
+      {
+        "id": "ep02-heart-bond",
+        "moodId": "calm_emotion",
+        "mode": "random",
+        "startShotId": "e2-s15",
+        "endShotId": "e2-s17",
+        "volume": 0.76,
+        "fadeInSec": 3,
+        "fadeOutSec": 3.5,
+        "transition": "crossfade",
+        "crossfadeSec": 3.5,
+        "ducking": "off",
+        "enabled": true
+      },
+      {
+        "id": "ep02-reforge-awakening",
+        "moodId": "awakening_awe",
+        "mode": "fixed",
+        "fixedTrackId": "ai-mood-awakening_awe",
+        "startShotId": "e2-s18",
+        "endShotId": "e2-s19",
+        "volume": 0.82,
+        "fadeInSec": 3,
+        "fadeOutSec": 3.5,
+        "transition": "crossfade",
+        "crossfadeSec": 3,
+        "ducking": "off",
+        "enabled": true
+      },
+      {
+        "id": "ep02-dark-pursuit",
+        "moodId": "sect_oppression",
+        "mode": "fixed",
+        "fixedTrackId": "dark-times-sect",
+        "startShotId": "e2-s20",
+        "endShotId": "e2-s20",
+        "sourceInSec": 24,
+        "volume": 0.82,
+        "fadeInSec": 2,
+        "fadeOutSec": 4,
+        "transition": "crossfade",
+        "crossfadeSec": 3,
+        "ducking": "off",
+        "enabled": true
+      }
+    ],
+    "shotPolicies": {}
+  }
+}

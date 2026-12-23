@@ -1,0 +1,381 @@
+{
+  "schema": "cineforge.h3production/v1",
+  "project": {
+    "title": "断剑重铸：九霄问仙 · 第1集（H3电影版）",
+    "aspectRatio": "9:16",
+    "fps": 24,
+    "draftSize": { "width": 480, "height": 864 },
+    "finalSize": { "width": 768, "height": 1344 },
+    "deliverySize": { "width": 1080, "height": 1920 },
+    "frameGrid": "17k+5",
+    "defaultFrames": 124,
+    "style": "photoreal_xianxia_cinematic",
+    "palette": "青墨冷调 + 金青灵力高光，体积光，浅景深，胶片颗粒",
+    "mediaRoot": "D:/CineForge-H3-Media/duanjian-ep01"
+  },
+  "audio": {
+    "strategy": "external_tts",
+    "discardH3Speech": true,
+    "note": "H3 联合音频仅在无对白且无乱语时作为环境床候选；对白全部 Qwen3-TTS 后期合成。"
+  },
+  "characters": [
+    {
+      "id": "yunjue",
+      "name": "云绝",
+      "role": "protagonist",
+      "sheetPrompt": "超写实电影级角色定妆照，20岁中国古风少年剑修，清瘦而骨相凌厉，剑眉星目，黑色长发半束、几缕碎发垂落额前，唇角带一丝血迹，穿灰白染血、略有破损的粗布宗门旧袍，腰悬半截断剑，气质隐忍不屈；竖屏9:16，中性灰青背景，柔和侧逆光，皮肤纹理、发丝、布料磨损清晰，85mm人像镜头，浅景深，胶片质感",
+      "negative": "卡通,动漫,插画,塑料皮肤,过度磨皮,网红脸,西式面孔,现代服饰,水印,文字,多人,肢体畸形",
+      "voice": { "emotion": "压抑倔强", "rate": 0.96 }
+    },
+    {
+      "id": "luli",
+      "name": "陆离",
+      "role": "antagonist",
+      "sheetPrompt": "超写实电影级角色定妆照，24岁中国古风仙侠大师兄，面容俊朗却阴狠傲慢，玉冠束发，剑眉上挑，穿银白绣金云纹华贵道袍、肩甲精致，仅以一只手持一柄寒光长剑，另一只手负在身后，画面中只有一把剑，姿态居高临下；竖屏9:16，冷色轮廓光，金纹刺绣与丝绸质感清晰，85mm人像，浅景深，胶片颗粒",
+      "negative": "卡通,动漫,插画,塑料皮肤,夸张美瞳,现代服饰,水印,文字,多人,肢体畸形,两把剑,多把武器,多余的手,手指畸形",
+      "voice": { "emotion": "傲慢阴冷", "rate": 1.02 }
+    },
+    {
+      "id": "taixu",
+      "name": "太虚长老",
+      "role": "supporting",
+      "sheetPrompt": "超写实电影级角色定妆照，约70岁中国仙侠宗门长老，白须及胸、白发整齐束冠，面容清癯冷漠，穿紫金刺绣宽袖道袍，手持白色马尾拂尘，仙风道骨却眼神无情；竖屏9:16，高台冷光与微弱金色灵光，布料与胡须细节真实，85mm人像，胶片质感",
+      "negative": "卡通,动漫,插画,塑料皮肤,现代服饰,水印,文字,多人,肢体畸形",
+      "voice": { "emotion": "威严冷漠", "rate": 0.92 }
+    }
+  ],
+  "locations": [
+    {
+      "id": "wensword_cliff",
+      "name": "问剑崖试剑台",
+      "platePrompt": "超写实电影级仙侠场景，万丈悬崖之巅的古老青石剑台，石缝中插满锈迹斑斑的古剑，地面有裂纹与积水，四周翻涌云海，远处隐现宗门殿宇与悬空山峰，黄昏雷云压顶、偶有青色闪电，冷青色调中一线残阳金光；竖屏9:16大远景，体积光，空气透视，史诗感，无人物，无文字",
+      "negative": "卡通,游戏低模,现代建筑,文字,水印,人物,模糊,过曝"
+    },
+    {
+      "id": "golden_gate",
+      "name": "云海天门",
+      "platePrompt": "超写实电影级仙侠奇观，厚重雷云从中央裂开，金色云海之上悬浮一扇高不见顶的巨大古老天门，门扉刻满发光篆文与剑形浮雕，金色光柱如瀑布倾泻，碎石与飞剑环绕，神圣而压迫；竖屏9:16仰拍，强烈体积光与辉光，极致细节，无人物，无现代元素",
+      "negative": "卡通,低质CG,现代建筑,文字水印,人物剪影以外的人脸,模糊"
+    }
+  ],
+  "shots": [
+    {
+      "id": "s01",
+      "index": 1,
+      "title": "问剑崖全景·雷云逼宫",
+      "beat": "hook",
+      "durationSec": 4.0,
+      "shotSize": "EWS",
+      "cameraMove": "slow_push_in",
+      "cameraAngle": "high_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": [],
+      "mode": "i2v",
+      "refs": ["loc:wensword_cliff"],
+      "h3Prompt": "镜头从云海高空缓慢推近悬崖剑台，雷云翻涌、青色闪电断续照亮石缝中的千百古剑，风卷雾气掠过地面，远处隐约可见围成半圆的弟子人影与高台。运镜沉稳压迫，冷青色调，体积光，电影级空气透视，写实仙侠质感。人物保持远景剪影，不说话、无口型。",
+      "sfx": ["狂风", "远雷", "剑鸣低吟"],
+      "dialogue": [
+        { "speakerId": "narrator", "text": "他们都当他是废人，却不知他体内，沉睡着万剑之主。", "emotion": "低沉悬念" }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s02",
+      "index": 2,
+      "title": "云绝半跪断剑拄地",
+      "beat": "setup",
+      "durationSec": 4.0,
+      "shotSize": "MS",
+      "cameraMove": "slow_orbit",
+      "cameraAngle": "low_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": ["yunjue"],
+      "mode": "r2v",
+      "refs": ["char:yunjue", "loc:wensword_cliff"],
+      "h3Prompt": "<Picture 1> 是角色云绝的唯一身份参考，严格保持其五官、半束黑发、染血灰白旧袍与手中断剑；<Picture 2> 是问剑崖场景与冷青光影参考。云绝单膝跪在湿冷青石上，以半截断剑支撑身体，胸口起伏、血从唇角滴落，碎发被风吹动；镜头低角度缓慢环绕，浅景深，背景弟子虚化成光斑。他紧闭嘴唇，不说话、无口型。",
+      "sfx": ["风声", "血滴声", "沉重呼吸"],
+      "dialogue": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s03",
+      "index": 3,
+      "title": "断剑缺口与血手特写",
+      "beat": "setup",
+      "durationSec": 3.5,
+      "shotSize": "ECU",
+      "cameraMove": "macro_push",
+      "cameraAngle": "top_down",
+      "locationId": "wensword_cliff",
+      "characterIds": ["yunjue"],
+      "mode": "i2v",
+      "refs": [],
+      "h3Prompt": "极近特写：云绝渗血的手紧握断剑残缺的剑刃，血珠沿冰冷金属纹路缓缓滑落、渗入缺口，积水涟漪微颤，远处闪电在剑身上反射一瞬冷光。微距镜头缓慢推近，金属磨损与皮肤纹理极致真实，浅景深，青冷色调。无人物面部，无对白。",
+      "sfx": ["血珠滴落", "金属微鸣", "雷声滚动"],
+      "dialogue": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s04",
+      "index": 4,
+      "title": "陆离剑指云绝逼交剑令",
+      "beat": "escalation",
+      "durationSec": 4.0,
+      "shotSize": "MCU",
+      "cameraMove": "push_in",
+      "cameraAngle": "slight_low_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": ["luli", "yunjue"],
+      "mode": "r2v",
+      "refs": ["char:luli", "char:yunjue", "loc:wensword_cliff"],
+      "h3Prompt": "<Picture 1> 是陆离的身份参考，保持玉冠、银白绣金道袍与傲慢神情；<Picture 2> 仅作为云绝衣着与断剑的局部参考；<Picture 3> 是场景光影参考。过肩镜头：前景是云绝模糊的肩与断剑，陆离居高临下踏出一步，华美长剑缓缓抬起、剑尖指向镜头，金纹剑格反射冷光，他眼神轻蔑。镜头缓慢推近陆离面部。人物不做说话口型，对白后期合成。",
+      "sfx": ["脚步", "剑刃出鞘摩擦", "弟子低语"],
+      "dialogue": [
+        { "speakerId": "luli", "text": "剑令，交出来。", "emotion": "阴冷命令" }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s05",
+      "index": 5,
+      "title": "踩手击飞断剑",
+      "beat": "escalation",
+      "durationSec": 4.5,
+      "shotSize": "MS",
+      "cameraMove": "handheld_follow",
+      "cameraAngle": "low_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": ["luli", "yunjue"],
+      "mode": "i2v",
+      "refs": ["char:luli", "char:yunjue", "loc:wensword_cliff"],
+      "h3Prompt": "低角度中景：陆离的靴子狠狠踩住云绝握剑的手腕，云绝半跪在地、手指被迫松开，唯一的半截断剑落在积水青石上溅起水花；陆离银白绣金袍角与手中长剑入画，周围青白弟子围拢嗤笑。画面中只有两名主要人物和一把断剑，不出现多余兵器或多余手臂。手持摄影轻微晃动，冷青雨景，写实仙侠质感。人物不做说话口型。",
+      "keyframe": {
+        "characterIds": [],
+        "scene": true,
+        "props": ["sword-broken"],
+        "maxRefs": 2,
+        "steps": 30,
+        "seedTag": "closeup-v2",
+        "prompt": "竖屏9:16超写实电影低角度局部特写，不出现人物面部，不出现围观人群。冷青雨水中的问剑崖青石地面：一只银白绣金袍角下的黑色官靴正踩住一只染血年轻手腕，手指被迫松开；同一柄断裂残剑的带柄半截落在积水里，分离剑尖在旁边，水花和血渍清晰。画面只允许一只靴子、一只手、两段残剑和青石地面，肢体数量准确，不出现完整长剑、第二把剑、多张脸或额外人物。",
+        "constraints": "单一镜头画面，浅景深，冷色侧光，雨滴与积水反射真实；禁止多脸、重复人物、多手、多剑、卡通感、字幕和水印。",
+        "h3Prompt": "低角度局部特写：陆离的靴子向下踩住云绝染血手腕，手指松开，带柄残段与分离剑尖落在积水青石上，水花和血渍缓慢溅开；镜头轻微手持震动，不出现人物面部，不增加额外手臂或武器。"
+      },
+      "sfx": ["骨骼受压", "断剑落地脆响", "哄笑", "雨声"],
+      "dialogue": [
+        { "speakerId": "luli", "text": "废人，不配握剑。", "emotion": "嘲弄" }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s06",
+      "index": 6,
+      "title": "太虚长老冷漠宣判",
+      "beat": "escalation",
+      "durationSec": 4.0,
+      "shotSize": "MS",
+      "cameraMove": "slow_pull_out",
+      "cameraAngle": "slight_high_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": ["taixu"],
+      "mode": "r2v",
+      "refs": ["char:taixu", "loc:wensword_cliff"],
+      "h3Prompt": "<Picture 1> 是太虚长老的身份参考，保持白须、紫金道袍与拂尘；<Picture 2> 是问剑崖高台场景。长老立于高台石阶之上，面无表情地挥下拂尘，白须与宽袖在风中微动，身后宗门殿宇隐入雷云。镜头缓慢后拉，凸显其高高在上与冷漠，冷色顶光。人物不做说话口型，对白后期合成。",
+      "sfx": ["拂尘破风", "远雷", "人群安静"],
+      "dialogue": [
+        { "speakerId": "taixu", "text": "逐出宗门，生死由天。", "emotion": "威严无情" }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s07",
+      "index": 7,
+      "title": "云绝抬眼：我不服",
+      "beat": "twist_setup",
+      "durationSec": 4.0,
+      "shotSize": "CU",
+      "cameraMove": "slow_push_in",
+      "cameraAngle": "eye_level_side",
+      "locationId": "wensword_cliff",
+      "characterIds": ["yunjue"],
+      "mode": "r2v",
+      "refs": ["char:yunjue", "loc:wensword_cliff"],
+      "h3Prompt": "<Picture 1> 是云绝的身份参考，严格保持五官、血迹与凌乱黑发；<Picture 2> 是场景光影参考。侧面近景：云绝缓缓抬头，碎发下的眼睛从隐忍转为锋利，一滴血沿下颌滑落，瞳孔深处隐约有极淡金光一闪而逝；背景雷云虚化。极慢推镜，浅景深，皮肤与血珠真实。人物嘴唇仅极轻微颤动，不做明显说话口型，台词后期合成。",
+      "sfx": ["心跳渐强", "风声减弱", "低频嗡鸣起"],
+      "dialogue": [
+        { "speakerId": "yunjue", "text": "我……不服。", "emotion": "压抑嘶吼的气声" }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s08",
+      "index": 8,
+      "title": "断剑吸血·金纹初亮",
+      "beat": "twist",
+      "durationSec": 4.0,
+      "shotSize": "ECU",
+      "cameraMove": "macro_orbit",
+      "cameraAngle": "top_down",
+      "locationId": "wensword_cliff",
+      "characterIds": ["yunjue"],
+      "mode": "i2v",
+      "refs": [],
+      "h3Prompt": "微距特效镜头：落在石缝中的半截断剑剧烈震颤，剑刃缺口吸收云绝的血珠，抽象的金青色能量纹路（不形成任何可辨认的文字或汉字）如熔岩般沿剑脊逐节点亮，光芒在雨水中折射，周围碎石与水珠轻微悬浮。镜头绕断剑缓慢旋转，金青光照亮湿冷青石，体积光与能量粒子细腻真实，无人物面部，无文字水印。",
+      "sfx": ["剑鸣共振", "能量涌动", "心跳重音"],
+      "dialogue": [],
+      "transitionIn": "flash_white"
+    },
+    {
+      "id": "s09",
+      "index": 9,
+      "title": "灵气爆发·环形冲击",
+      "beat": "climax",
+      "durationSec": 5.0,
+      "shotSize": "WS",
+      "cameraMove": "shockwave_pull",
+      "cameraAngle": "low_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": ["yunjue"],
+      "mode": "i2v",
+      "refs": ["char:yunjue", "loc:wensword_cliff"],
+      "h3Prompt": "全景低角度：黑色长发、身穿灰白染血古风长袍的云绝为中心爆发金青色环形灵气冲击波，雨水与碎石被掀飞成环，周围青白古风弟子衣袍狂舞、踉跄后退，插地古剑纷纷震颤；云绝仍半跪却缓缓抬头，金青灵纹沿手背与脖颈蔓延亮起，黑色长发与古风衣摆在能量风暴中向上翻飞。镜头随冲击波快速后拉，体积光、粒子与尘雾真实，写实仙侠大场面，人物不说话。",
+      "sfx": ["灵气爆炸", "众人惊呼", "碎石飞溅", "剑鸣渐强"],
+      "dialogue": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s10",
+      "index": 10,
+      "title": "万剑出鞘·朝宗悬浮",
+      "beat": "climax",
+      "durationSec": 5.0,
+      "shotSize": "EWS",
+      "cameraMove": "crane_up",
+      "cameraAngle": "low_to_high",
+      "locationId": "wensword_cliff",
+      "characterIds": [],
+      "mode": "i2v",
+      "refs": ["loc:wensword_cliff"],
+      "h3Prompt": "宏大奇观镜头：问剑崖石缝中千百柄古剑同时出鞘，带起泥水与灵光悬浮升空，剑尖一致朝向中心的云绝，形成旋转的剑之漩涡；云层被剑气撕开缝隙，金青光柱冲天。摄影机从低角度沿剑群摇臂上升，金属反射、运动模糊与粒子真实，史诗感，远景人物为剪影，无对白。",
+      "sfx": ["万剑齐鸣", "金属破空", "雷云翻滚"],
+      "dialogue": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s11",
+      "index": 11,
+      "title": "陆离惊恐后退",
+      "beat": "escalation",
+      "durationSec": 3.5,
+      "shotSize": "MCU",
+      "cameraMove": "handheld_back",
+      "cameraAngle": "slight_high_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": ["luli"],
+      "mode": "r2v",
+      "refs": ["char:luli", "loc:wensword_cliff"],
+      "h3Prompt": "<Picture 1> 是陆离的身份参考，保持玉冠与银白绣金道袍；<Picture 2> 是场景光影参考。陆离踉跄后退一步，华贵长剑横在胸前，瞳孔收缩、额头渗汗，金青剑光在他脸上明灭，身后是悬浮剑群的虚化光点。手持镜头轻微后退晃动，浅景深。人物不做说话口型，惊叫台词后期合成。",
+      "sfx": ["后退脚步", "剑鸣压迫", "急促呼吸"],
+      "dialogue": [
+        { "speakerId": "luli", "text": "这、这是什么力量？！", "emotion": "惊恐慌乱" }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s12",
+      "index": 12,
+      "title": "云绝升空·剑气巨龙",
+      "beat": "climax",
+      "durationSec": 5.0,
+      "shotSize": "WS",
+      "cameraMove": "hero_rise",
+      "cameraAngle": "extreme_low_angle",
+      "locationId": "wensword_cliff",
+      "characterIds": ["yunjue"],
+      "mode": "r2v",
+      "refs": ["char:yunjue", "loc:wensword_cliff"],
+      "h3Prompt": "<Picture 1> 是觉醒后云绝的身份参考，保持同一五官与发型，新增金青灵纹与瞳中金焰；<Picture 2> 是问剑崖场景。极低角度仰拍：云绝缓缓升空，灰白旧袍与黑发在灵气中猎猎飞舞，周身金青符文环绕，身后剑气凝聚成一条半透明的青金巨龙虚影，龙鳞与光粒清晰，云海与剑群在下方铺展。镜头上升环绕，神圣而压迫，电影级体积光。人物不说话。",
+      "sfx": ["龙吟剑气", "能量轰鸣", "万剑共振"],
+      "dialogue": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s13",
+      "index": 13,
+      "title": "一剑挥下·剑气破敌",
+      "beat": "climax",
+      "durationSec": 5.0,
+      "shotSize": "WS",
+      "cameraMove": "fast_follow_slash",
+      "cameraAngle": "side_low",
+      "locationId": "wensword_cliff",
+      "characterIds": ["yunjue", "luli"],
+      "mode": "i2v",
+      "refs": ["char:yunjue", "char:luli", "loc:wensword_cliff"],
+      "h3Prompt": "动作高潮：黑色长发、身穿灰白染血古风长袍的云绝自空中挥剑，金青剑气凝成巨大月牙形光刃撕裂雨幕；对面银白绣金道袍、玉冠束发的陆离举剑格挡，半透明护体光罩如玻璃般炸裂，长剑断折，人被冲击波掀飞撞向石栏，碎石与雨水呈放射状飞溅。严格保持中国古风服饰与束发，禁止现代夹克、现代长裤、短发或枪械。镜头快速跟随剑气并轻微震动，动态模糊真实，无血腥特写，人物不做说话口型。",
+      "keyframe": {
+        "characterIds": [],
+        "scene": true,
+        "props": ["sword-awakened"],
+        "maxRefs": 2,
+        "steps": 30,
+        "seedTag": "slash-v2",
+        "prompt": "竖屏9:16超写实电影动作特写，不出现两张脸，不出现完整双人全身构图。问剑崖暴雨青石台上，只看得到云绝染血灰白长袍的手臂、衣袖和一柄觉醒残剑斜劈而下；残剑拖出金青色月牙剑气，前方一柄银白长剑的局部剑刃正在崩裂，护体灵光像玻璃一样碎开，雨水、碎石和光粒沿冲击方向放射飞溅。画面只允许一只主动作手臂、一柄觉醒残剑、少量断裂剑刃碎片和青石环境，不出现额外人物、多手、多剑或现代物体。",
+        "constraints": "强烈动态模糊但主体剑刃结构清楚，冷青雨幕与金青能量对比，单一电影镜头，无字幕、无文字、无分镜边框。",
+        "h3Prompt": "镜头贴近挥下的觉醒残剑快速跟随，金青月牙剑气撕裂雨幕，前方银白剑刃与护体灵光崩裂，雨水碎石放射飞溅；只出现局部手臂和武器，不出现第二张人脸，避免多手多剑和肢体变形。"
+      },
+      "sfx": ["剑气破空", "护罩碎裂", "重击", "石栏崩裂"],
+      "dialogue": [],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s14",
+      "index": 14,
+      "title": "长老失态·拂尘崩断",
+      "beat": "twist",
+      "durationSec": 3.5,
+      "shotSize": "MCU",
+      "cameraMove": "snap_push",
+      "cameraAngle": "eye_level",
+      "locationId": "wensword_cliff",
+      "characterIds": ["taixu"],
+      "mode": "r2v",
+      "refs": ["char:taixu", "loc:wensword_cliff"],
+      "h3Prompt": "<Picture 1> 是太虚长老的身份参考，保持白须与紫金道袍；<Picture 2> 是场景参考。太虚长老猛地从座前站起，手中拂尘的马尾与木柄在失控灵气中断裂飞散，他双眼圆睁、白须颤动，脸上金青光芒急速明灭，失态后退半步。镜头快速推近后稳住，浅景深。人物不做说话口型，台词后期合成。",
+      "sfx": ["拂尘断裂", "长老吸气", "远处轰鸣"],
+      "dialogue": [
+        { "speakerId": "taixu", "text": "星魂觉醒……怎么可能！", "emotion": "震惊失声" }
+      ],
+      "transitionIn": "cut"
+    },
+    {
+      "id": "s15",
+      "index": 15,
+      "title": "天门开启·御剑而去",
+      "beat": "cliffhanger",
+      "durationSec": 5.0,
+      "shotSize": "EWS",
+      "cameraMove": "tilt_up_then_follow",
+      "cameraAngle": "extreme_low_angle",
+      "locationId": "golden_gate",
+      "characterIds": ["yunjue"],
+      "mode": "i2v",
+      "refs": ["loc:golden_gate", "char:yunjue"],
+      "h3Prompt": "终极悬念镜头：厚重雷云向两侧裂开，金色云海之上矗立一扇高不见顶的巨大双扇石门，门面只有抽象发光剑形纹路与流云浮雕，没有任何文字、匾额、碑文或塔楼结构；门缝中金色光柱倾泻而下。黑色长发、灰白古风长袍的云绝与万千飞剑从崖台升起，逆着光柱飞向天门，衣袍与长发在金光中飞舞，最后他染血的侧脸短暂回眸、金瞳明亮。镜头先仰拍巨门再跟随上升，神圣宏大，体积光、光粒与云海极致真实。人物不做说话口型，古音旁白后期合成。",
+      "sfx": ["天门轰鸣", "符文共鸣", "飞剑破空", "恢弘合唱铺底"],
+      "dialogue": [
+        { "speakerId": "narrator", "text": "星魂归位——飞升之门，已开。", "emotion": "恢弘古音" }
+      ],
+      "transitionIn": "fade_white"
+    }
+  ],
+  "edit": {
+    "titleCardSec": 2.2,
+    "endCardSec": 3.2,
+    "titleText": "断剑重铸：九霄问仙",
+    "endText": "第1集 完 · 下集：剑破九霄",
+    "subtitleStyle": "viral_bold_xianxia",
+    "colorGrade": "celestial_teal_gold",
+    "bgmDucking": true,
+    "loudnessLUFS": -14
+  }
+}

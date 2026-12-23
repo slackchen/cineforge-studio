@@ -1,0 +1,41 @@
+:root {
+  color-scheme: dark;
+
+  /* Deep Obsidian Cinema Palette */
+  --bg-canvas: #0b0c10;
+  --bg-panel: #12141b;
+  --bg-card: #181b24;
+  --bg-elevated: #202431;
+  --bg-input: #0e1016;
+
+  /* Warm Amber Gold Accent */
+  --amber-400: #f2bc57;
+  --amber-500: #e5a93c;
+  --amber-600: #d48e24;
+  --amber-glow: rgba(229, 169, 60, 0.22);
+  --amber-border: rgba(229, 169, 60, 0.45);
+
+  /* Text Hierarchy */
+  --text-primary: #f2f4f8;
+  --text-secondary: #a4acb9;
+  --text-muted: #6c7484;
+
+  /* Borders & Hairlines */
+  --border-subtle: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.14);
+
+  /* Semantics */
+  --status-green: #2ecc71;
+  --status-blue: #4da6ff;
+  --status-red: #ef5350;
+  --status-purple: #ab47bc;
+
+  /* Typography */
+  --font-sans: 'Microsoft YaHei UI', 'PingFang SC', 'Segoe UI', system-ui, sans-serif;
+  --font-mono: 'Cascadia Mono', 'JetBrains Mono', Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --shadow-card: 0 10px 30px rgba(0, 0, 0, 0.35);
+}

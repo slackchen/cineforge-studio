@@ -1,0 +1,39 @@
+# Dependencies & build outputs
+node_modules/
+dist/
+dist-electron/
+release/
+
+# Local AI runtimes & model weights (download via EnginesStation or `pnpm run setup:h3`)
+runtime/
+
+# Rendered deliverables & local backups
+deliverables/
+productions/**/manifest-backups/
+
+# Large media & model weights
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.wav
+*.mp3
+*.flac
+*.safetensors
+*.gguf
+*.onnx
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.tar.bz2
+*.zip
+*.7z
+
+# Environment, logs, temp & OS files
+.env
+.env.*
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

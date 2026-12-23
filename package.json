@@ -1,0 +1,68 @@
+{
+  "name": "cineforge-studio",
+  "version": "1.0.0",
+  "description": "CineForge Studio (影铸工坊) — Local-first open-source AI short-drama & film workflow studio",
+  "private": true,
+  "type": "module",
+  "main": "dist-electron/main.cjs",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build:electron": "node scripts/build-electron.mjs",
+    "build:web": "vite build",
+    "build": "node scripts/build-all.mjs",
+    "start": "electron .",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "bible:qwen": "node scripts/h3/gen-bible-qwen.mjs",
+    "keyframes:qwen": "node scripts/h3/gen-keyframes-qwen.mjs",
+    "h3:render": "node scripts/h3/h3-render.mjs",
+    "h3:cut": "node scripts/h3/build-h3-cut.mjs",
+    "animatic:smooth": "node scripts/h3/build-animatic.mjs",
+    "sound:mix": "node scripts/h3/build-soundmix.mjs",
+    "sfx:procedural": "node scripts/h3/gen-sfx-procedural.mjs",
+    "package:win": "node scripts/build-all.mjs && electron-builder --win --dir",
+    "package:green": "pwsh -NoProfile -ExecutionPolicy Bypass -File scripts/runtime/build-green-bundle.ps1",
+    "setup:h3": "powershell -NoProfile -ExecutionPolicy Bypass -File scripts/runtime/setup-h3-runtime.ps1"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "pnpm": {
+    "onlyBuiltDependencies": [
+      "electron",
+      "esbuild"
+    ]
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^4.4.1",
+    "electron": "^35.2.0",
+    "electron-builder": "^26.0.12",
+    "esbuild": "^0.25.3",
+    "typescript": "^5.8.3",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.3"
+  },
+  "build": {
+    "appId": "com.cineforge.studio",
+    "productName": "CineForge Studio",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "dist-electron/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  }
+}
